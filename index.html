@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diporto FC | Escola de Futebol em Porto Alegre</title>
+<meta name="description" content="Diporto Futebol Clube: formamos atletas completos e de alta performance, emocionalmente saudáveis e com valores. Sedes em Petrópolis e Vila Ipiranga, Porto Alegre. Agende uma aula experimental.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d2449; --navy-2:#132f5c; --navy-3:#0a1c3a;
+    --gold:#e9b42e; --gold-2:#c98f1c; --white:#fff; --muted:#b9c4d8;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--navy);color:var(--white);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1140px,92%);margin:0 auto}
+  h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1}
+  h2{font-size:clamp(2.4rem,5vw,3.6rem);margin-bottom:.4em}
+  .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
+  .eyebrow::before{content:"★";}
+  .lead{color:var(--muted);max-width:640px;font-size:1.05rem}
+  section{padding:96px 0}
+
+  .btn{display:inline-flex;align-items:center;gap:.6rem;padding:16px 28px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:#f5c544}
+  .btn-ghost{border:2px solid rgba(255,255,255,.3)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .btn svg{width:20px;height:20px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(13,36,73,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(233,180,46,.15)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:.7rem;font-family:"Bebas Neue";font-size:1.7rem;letter-spacing:.05em}
+  .brand .crest{width:42px;height:42px}
+  .nav ul{display:flex;gap:1.8rem;list-style:none;font-weight:500;font-size:.95rem}
+  .nav ul a:hover{color:var(--gold)}
+  .nav .btn{padding:10px 20px;font-size:.9rem}
+  @media(max-width:860px){.nav ul{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:80px 0 110px;background:
+      radial-gradient(ellipse at 75% 40%,rgba(233,180,46,.22),transparent 55%),
+      repeating-conic-gradient(from 0deg at 75% 45%,rgba(233,180,46,.025) 0 6deg,transparent 6deg 18deg),
+      var(--navy)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(3.2rem,8vw,6.2rem)}
+  .hero h1 span{color:var(--gold)}
+  .hero .lead{margin:1.4rem 0 2.2rem;font-size:1.15rem}
+  .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
+  .hero-crest{width:100%;max-width:420px;margin:0 auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
+  .stars{color:var(--gold);letter-spacing:.4em;font-size:1.1rem;margin-bottom:1rem}
+  .stats{display:flex;gap:2.5rem;margin-top:3rem;flex-wrap:wrap}
+  .stats strong{display:block;font-family:"Bebas Neue";font-size:2.4rem;color:var(--gold);line-height:1}
+  .stats span{color:var(--muted);font-size:.9rem}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-crest{max-width:260px;order:-1}}
+
+  /* metodologia */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+  .card{background:var(--navy-2);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius);padding:2rem}
+  .card .icon{width:54px;height:54px;border-radius:12px;background:rgba(233,180,46,.12);display:grid;place-items:center;margin-bottom:1.2rem;color:var(--gold)}
+  .card .icon svg{width:28px;height:28px}
+  .card h3{font-size:1.9rem;margin-bottom:.5rem}
+  .card p{color:var(--muted)}
+  .values{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.4rem}
+  .values span{border:1px solid rgba(233,180,46,.4);color:var(--gold);padding:8px 16px;border-radius:999px;font-weight:600;font-size:.9rem}
+  @media(max-width:860px){.pillars{grid-template-columns:1fr}}
+
+  /* banda gold */
+  .band{background:var(--gold);color:var(--navy);padding:56px 0}
+  .band .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+  .band h2{margin:0;font-size:clamp(2rem,4.5vw,3rem)}
+  .band .btn{background:var(--navy);color:var(--white)}
+
+  /* sedes */
+  .alt{background:var(--navy-3)}
+  .sedes{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:3rem}
+  .sede{background:var(--navy-2);border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+  .sede iframe{width:100%;height:240px;border:0;filter:grayscale(.3) contrast(1.05)}
+  .sede-body{padding:1.6rem 1.8rem 2rem}
+  .sede h3{font-size:2rem;color:var(--gold)}
+  .sede address{font-style:normal;color:var(--muted);margin:.3rem 0 1.2rem}
+  .sede a.link{color:var(--gold);font-weight:600}
+  @media(max-width:860px){.sedes{grid-template-columns:1fr}}
+
+  .schedule{margin-top:3rem;background:var(--navy-2);border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:14px 20px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06)}
+  th{background:rgba(233,180,46,.12);color:var(--gold);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+  td{color:#dfe6f2}
+  tr:last-child td{border-bottom:0}
+  .note{color:var(--muted);font-size:.85rem;padding:14px 20px}
+  @media(max-width:600px){th,td{padding:10px 12px;font-size:.88rem}}
+
+  /* eventos */
+  .events{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.4rem;margin-top:3rem}
+  .event{border-radius:var(--radius);padding:4rem 2rem 2rem;position:relative;overflow:hidden;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--navy-2);border:1px solid rgba(255,255,255,.06)}
+  .event.featured{background:linear-gradient(160deg,var(--gold) 0%,var(--gold-2) 100%);color:var(--navy)}
+  .event.featured p{color:var(--navy-3)}
+  .event .tag{position:absolute;top:1.4rem;left:2rem;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+  .event h3{font-size:2.3rem;margin-bottom:.4rem}
+  .event p{color:var(--muted)}
+  .event .btn{margin-top:1.2rem;align-self:flex-start;background:var(--navy);color:var(--white);padding:12px 22px;font-size:.9rem}
+  @media(max-width:860px){.events{grid-template-columns:1fr}}
+
+  /* depoimentos */
+  .testis{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+  .testi{background:var(--navy-2);border-radius:var(--radius);padding:2rem;border-left:4px solid var(--gold)}
+  .testi p{font-size:1.02rem;margin-bottom:1.2rem}
+  .testi strong{display:block}
+  .testi span{color:var(--muted);font-size:.88rem}
+  .testi .q{font-family:"Bebas Neue";color:var(--gold);font-size:3.5rem;line-height:.6;display:block;margin-bottom:.6rem}
+  @media(max-width:860px){.testis{grid-template-columns:1fr}}
+
+  /* cta final */
+  .final{text-align:center;background:
+      radial-gradient(ellipse at 50% 0%,rgba(233,180,46,.25),transparent 60%),var(--navy)}
+  .final h2{font-size:clamp(2.8rem,6vw,4.6rem)}
+  .final .lead{margin:0 auto 2rem}
+
+  footer{background:var(--navy-3);padding:48px 0;color:var(--muted);font-size:.9rem}
+  .foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
+  .socials{display:flex;gap:1rem}
+  .socials a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.15);display:grid;place-items:center}
+  .socials a:hover{border-color:var(--gold);color:var(--gold)}
+  .socials svg{width:18px;height:18px}
+
+  /* whatsapp flutuante */
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:32px;height:32px;color:#fff}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- Escudo: se existir logo.png na mesma pasta, ele é usado; senão aparece este escudo em SVG -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="crest" viewBox="0 0 200 230">
+    <g fill="#e9b42e">
+      <polygon points="100,0 105,12 118,12 108,20 112,32 100,25 88,32 92,20 82,12 95,12"/>
+      <polygon points="62,10 66,19 75,19 68,25 71,34 62,29 53,34 56,25 49,19 58,19" transform="scale(.8) translate(15,12)"/>
+      <polygon points="138,10 142,19 151,19 144,25 147,34 138,29 129,34 132,25 125,19 134,19" transform="scale(.8) translate(35,12)"/>
+    </g>
+    <path d="M18 50 Q100 30 182 50 L182 140 Q182 195 100 225 Q18 195 18 140 Z" fill="#e9b42e"/>
+    <path d="M26 57 Q100 39 174 57 L174 140 Q174 189 100 216 Q26 189 26 140 Z" fill="#fff"/>
+    <path d="M32 62 Q100 45 168 62 L168 140 Q168 184 100 209 Q32 184 32 140 Z" fill="#0d2449"/>
+    <path d="M32 62 Q100 45 168 62 L168 122 L32 122 Z" fill="#e9b42e"/>
+    <path d="M100 122 L60 62 M100 122 L140 62 M100 122 L32 90 M100 122 L168 90" stroke="#f3c64a" stroke-width="9" opacity=".6"/>
+    <circle cx="100" cy="98" r="18" fill="#0d2449"/>
+    <path d="M100 82 a16 16 0 0 1 0 32 a16 16 0 0 1 0 -32 m0 6 l6 4 -2 7 h-8 l-2 -7 z" fill="#e9b42e"/>
+    <text x="100" y="160" text-anchor="middle" font-family="Bebas Neue, Impact, sans-serif" font-size="40" fill="#fff" letter-spacing="1">DIPORTO</text>
+    <text x="100" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="10" fill="#fff" letter-spacing="1">★ FUTEBOL CLUBE ★</text>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#topo" class="brand">
+      <img class="crest" src="logo.png" alt="Escudo Diporto FC" onerror="this.outerHTML='<svg class=&quot;crest&quot;><use href=&quot;#crest&quot;/></svg>'">
+      DIPORTO FC
+    </a>
+    <ul>
+      <li><a href="#metodologia">Metodologia</a></li>
+      <li><a href="#sedes">Sedes e horários</a></li>
+      <li><a href="#eventos">Eventos</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+    </ul>
+    <a class="btn btn-gold wa-link" href="#">Aula experimental</a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <div class="stars">★★★★★</div>
+        <h1>Formamos atletas <span>completos.</span></h1>
+        <p class="lead">Alta performance, saúde emocional e valores do esporte. Uma escola de futebol em Porto Alegre que desenvolve o atleta e a pessoa.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold wa-link" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ico"/></svg>
+            Agendar aula experimental
+          </a>
+          <a class="btn btn-ghost" href="#sedes">Ver sedes e horários</a>
+        </div>
+        <div class="stats">
+          <div><strong>2</strong><span>sedes em Porto Alegre</span></div>
+          <div><strong>4 mil+</strong><span>seguidores no Instagram</span></div>
+          <div><strong>Orlando</strong><span>intercâmbio esportivo</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <img class="hero-crest" src="logo.png" alt="Escudo Diporto Futebol Clube" onerror="this.outerHTML='<svg class=&quot;hero-crest&quot; viewBox=&quot;0 0 200 230&quot;><use href=&quot;#crest&quot;/></svg>'">
+      </div>
+    </div>
+  </section>
+
+  <section id="metodologia">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">Metodologia</div>
+        <h2>Mais que treino. Formação.</h2>
+        <p class="lead">Nosso método trabalha o atleta por inteiro: técnica, físico, cabeça e caráter. Cada treino tem objetivo claro e acompanhamento de perto.</p>
+      </div>
+      <div class="pillars">
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2-1 4h-4l-1-4z"/></svg></div>
+          <h3>Atleta completo</h3>
+          <p>Fundamentos técnicos, leitura de jogo e preparo físico adequado a cada idade.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+          <h3>Alta performance</h3>
+          <p>Treinos com metodologia, metas e avaliação contínua para quem quer ir além.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6a5.5 5.5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></div>
+          <h3>Saúde emocional</h3>
+          <p>Confiança, autocontrole e prazer em jogar. Atleta feliz rende mais e vai mais longe.</p>
+        </div>
+      </div>
+      <div class="values reveal">
+        <span>Respeito</span><span>Disciplina</span><span>Trabalho em equipe</span><span>Fair play</span><span>Superação</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>A primeira aula é para conhecer.</h2>
+      <a class="btn wa-link" href="#">Chamar no WhatsApp</a>
+    </div>
+  </div>
+
+  <section id="sedes" class="alt">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">Sedes e horários</div>
+        <h2>Duas sedes em Porto Alegre</h2>
+        <p class="lead">Escolha a mais perto de você. Os horários variam por idade e sede.</p>
+      </div>
+      <div class="sedes">
+        <div class="sede reveal">
+          <iframe loading="lazy" title="Mapa Arena Diporto" src="https://www.google.com/maps?q=R.+Curvelo,+110+-+Petr%C3%B3polis,+Porto+Alegre+-+RS&output=embed"></iframe>
+          <div class="sede-body">
+            <h3>Arena Diporto</h3>
+            <address>R. Curvelo, 110 · Petrópolis<br>Porto Alegre / RS · 90410-010</address>
+            <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=R.+Curvelo,+110+-+Petr%C3%B3polis,+Porto+Alegre+-+RS">Como chegar →</a>
+          </div>
+        </div>
+        <div class="sede reveal">
+          <iframe loading="lazy" title="Mapa Sede Av. do Forte" src="https://www.google.com/maps?q=Av.+do+Forte,+1152+-+Vila+Ipiranga,+Porto+Alegre+-+RS&output=embed"></iframe>
+          <div class="sede-body">
+            <h3>Sede Av. do Forte</h3>
+            <address>Av. do Forte, 1152 · Vila Ipiranga<br>Porto Alegre / RS · 91360-001</address>
+            <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Av.+do+Forte,+1152+-+Vila+Ipiranga,+Porto+Alegre+-+RS">Como chegar →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TODO: substituir pela grade real de horários (destaque "Horários" do Instagram) -->
+      <div class="schedule reveal">
+        <table>
+          <thead><tr><th>Categoria</th><th>Idade</th><th>Arena Diporto</th><th>Av. do Forte</th></tr></thead>
+          <tbody>
+            <tr><td>Sub-7 / Sub-9</td><td>5 a 8 anos</td><td>Seg e Qua · 18h</td><td>Ter e Qui · 18h</td></tr>
+            <tr><td>Sub-11 / Sub-13</td><td>9 a 12 anos</td><td>Seg e Qua · 19h</td><td>Ter e Qui · 19h</td></tr>
+            <tr><td>Sub-15 / Sub-17</td><td>13 a 17 anos</td><td>Ter e Qui · 19h</td><td>Seg e Qua · 19h</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Horários sujeitos a alteração. Confirme a sua turma pelo WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="eventos">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">Eventos</div>
+        <h2>Competir, viajar, viver o jogo</h2>
+      </div>
+      <div class="events">
+        <div class="event featured reveal">
+          <span class="tag">Intercâmbio</span>
+          <h3>Jogue em Orlando pela Diporto</h3>
+          <p>Uma experiência internacional para nossos atletas competirem e treinarem nos Estados Unidos.</p>
+          <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1DCOxqRLG6xM7-GY_-T427EORTuyktMjN/view?usp=drivesdk">Ver detalhes</a>
+        </div>
+        <div class="event reveal">
+          <span class="tag">Competição</span>
+          <h3>Copa Laçador</h3>
+          <p>Nossos atletas em campo representando a Diporto em uma das competições da cidade.</p>
+        </div>
+        <div class="event reveal">
+          <span class="tag">Festival</span>
+          <h3>Fun Series</h3>
+          <p>Jogos e desafios para os pequenos se divertirem e aprenderem a competir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODO: trocar pelos depoimentos reais (destaque "Depoimentos" do Instagram) -->
+  <section id="depoimentos" class="alt">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow">Depoimentos</div>
+        <h2>Quem vive a Diporto</h2>
+      </div>
+      <div class="testis">
+        <div class="testi reveal"><span class="q">“</span><p>Meu filho evoluiu muito no futebol e, principalmente, na confiança. O cuidado dos professores faz diferença.</p><strong>Nome do responsável</strong><span>Pai de atleta Sub-11</span></div>
+        <div class="testi reveal"><span class="q">“</span><p>Treino sério, com método, mas sem perder a alegria de jogar. Ela sai de cada aula querendo mais.</p><strong>Nome do responsável</strong><span>Mãe de atleta Sub-9</span></div>
+        <div class="testi reveal"><span class="q">“</span><p>Aqui aprendi que ser atleta é também respeitar o colega e o adversário. Virou minha segunda casa.</p><strong>Nome do atleta</strong><span>Atleta Sub-15</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap reveal">
+      <div class="stars">★★★★★</div>
+      <h2>Venha fazer uma aula experimental</h2>
+      <p class="lead">Mande uma mensagem com a idade do atleta e o bairro. A gente indica a turma ideal.</p>
+      <a class="btn btn-gold wa-link" href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ico"/></svg>
+        (51) 99159-1131
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="brand" style="color:#fff;margin-bottom:.4rem">DIPORTO FUTEBOL CLUBE</div>
+      Arena Diporto · R. Curvelo, 110 · Petrópolis<br>
+      Sede · Av. do Forte, 1152 · Vila Ipiranga · Porto Alegre/RS
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/diporto.fc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="https://www.facebook.com/diporto.fc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.4.2-.5.5-.5z"/></svg></a>
+      <a class="wa-link" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ico"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:2rem;font-size:.8rem;opacity:.7">© <span id="ano"></span> Diporto Futebol Clube</div>
+</footer>
+
+<a class="wa-float wa-link" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa-ico"/></svg></a>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="wa-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+</svg>
+
+<script>
+  const WA = "5551991591131";
+  const msg = encodeURIComponent("Olá! Vim pelo site e quero agendar uma aula experimental na Diporto FC.");
+  document.querySelectorAll(".wa-link").forEach(a=>{a.href=`https://wa.me/${WA}?text=${msg}`;a.target="_blank";a.rel="noopener"});
+  document.getElementById("ano").textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
